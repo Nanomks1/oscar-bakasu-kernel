@@ -159,7 +159,10 @@ jobs:
           OrangeFox first. Built with AI help - read the README
           warning and understand the risk before using."
           if gh release view "$TAG" > /dev/null 2>&1; then
+            # Re-run of the same run number: replace assets AND notes,
+            # so the SHA256 in the notes always matches the zip.
             gh release upload "$TAG" "out/$ZIP_NAME" "out/$ZIP_NAME.sha256" out/BUILD-INFO.txt --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES"
           else
             gh release create "$TAG" "out/$ZIP_NAME" "out/$ZIP_NAME.sha256" out/BUILD-INFO.txt \
               --title "$TITLE" --notes "$NOTES"
