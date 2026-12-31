@@ -8,7 +8,7 @@ data. No coding needed: GitHub Actions builds, you tap **Run
 workflow** and download.
 
 > **Built with AI help.** Created by the owner (not a programmer)
-> with an AI assistant (Muse, by Meta); the owner tested builds on
+> with an AI assistant; the owner tested builds on
 > a real RMX3471. AI-written code can still contain mistakes. A bad
 > kernel zip can bootloop the phone or break Wi-Fi/camera. Keep the
 > rescue kit, back up Boot before flashing, verify the summary
